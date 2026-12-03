@@ -117,9 +117,9 @@
         FKEY {
             label = "FKEY";
             bindings = <
-&kp F1   &kp F2   &kp F3   &kp F4   &bt BT_NXT  &none  &bootloader &sys_reset      &out OUT_TOG &none 
-&kp F6   &kp F7   &kp F8   &kp F9   &bt BT_PRV  &none  &kp RGUI    &kp RALT        &kp RCTRL    &kp RSHFT
-&kp F11  &kp F12  &kp F13  &kp F14  &bt BT_CLR  &none  &bt BT_CLR  &bt BT_NXT      &bt BT_PRV   &none
+&kp F1   &kp F2   &kp F3   &kp F4   &none       &none  &bootloader &sys_reset      &out OUT_TOG &none 
+&kp F5   &kp F6   &kp F7   &kp F8   &none       &none  &kp RGUI    &kp RALT        &kp RCTRL    &kp RSHFT
+&kp F9  &kp F10  &kp F11  &kp F12   &none       &none  &bt BT_CLR  &bt BT_NXT      &bt BT_PRV   &none
                            &none    &none       &none  &none
             >;
 
@@ -141,7 +141,7 @@
         GAME2 {
             label = "GAME2";
             bindings = <
-&kp M   &kp I   &kp T   &kp G    &kp B   &none  &none  &none  &none  &to 0
+&kp M   &kp I   &kp T   &kp G    &kp B   &kp P  &none  &none  &none  &to 0
 &kp N1  &kp N2  &kp N3  &kp N4   &kp N5  &none  &none  &none  &none  &none
 &kp N6  &kp N7  &kp N8  &kp N9   &kp N0  &none  &none  &none  &none  &none
                         &kp ESC  &none   &none  &none
