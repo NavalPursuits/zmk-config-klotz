@@ -8,9 +8,9 @@
 #define NAV   1
 #define SYM   2
 #define NUM   3
-#define FKEY  4
-#define GAME1 5
-#define GAME2 6
+#define FK    4
+#define G1    5
+#define G2    6
 
 &mt {
     quick-tap-ms = <100>;
@@ -67,21 +67,21 @@
         compatible = "zmk,keymap";
 
         BASE {
-            label = "BASE";
+            label = "base";
             bindings = <
 &kp Q        &kp W        &kp F       &kp P        &kp B      &kp J      &kp L       &kp U       &kp Y        &kp RET
 &mt LSHFT A  &mt LCTRL R  &mt LALT S  &mt LGUI T   &kp G      &kp M      &mt RGUI N  &mt RALT E  &mt RCTRL I  &mt LSHFT O
 &kp Z        &kp X        &kp C       &kp D        &kp V      &kp K      &kp H       &kp COMMA   &kp DOT      &kp FSLH
-                                      &lt 3 SPACE  &lt 1 TAB  &lt 4 DEL  &lt 2 BSPC
+                                      &lt NUM SPACE  &lt NAV TAB  &lt FK DEL  &lt SYM BSPC
             >;
 
             sensor-bindings = <&inc_dec_kp C_VOL_UP C_VOL_DN>;
         };
 
         NAV {
-            label = "NAVI";
+            label = "navigation";
             bindings = <
-&none      &none      &none         &none     &none     &none      &kp CAPS    &kp INSERT        &msc SCRL_UP    &to 5
+&none      &none      &none         &none     &none     &none      &kp CAPS    &kp INSERT        &msc SCRL_UP    &to G1
 &kp LSHFT  &kp LCTRL  &kp LEFT_ALT  &kp LGUI  &none     &kp PG_UP  &kp LEFT    &kp DOWN  &kp UP  &kp RIGHT
 &none      &none      &none         &none     &none     &kp PG_DN  &caps_word  &kp PSCRN         &msc SCRL_DOWN  &none
                                     &trans    &trans    &kp ESC    &kp F2
@@ -91,7 +91,7 @@
         };
 
         SYM {
-            label = "SYM";
+            label = "symbols";
             bindings = <
 &kp DQT    &kp BSLH  &kp LEFT_BRACE        &kp RIGHT_BRACE        &kp PIPE2  &none  &kp CARET   &none       &none      &none
 &kp COLON  &kp SEMI  &kp AT                &kp SQT                &kp EXCL   &none  &kp LS(N3)  &kp DOLLAR  &kp GRAVE  &kp LS(NUHS)
@@ -103,7 +103,7 @@
         };
 
         NUM {
-            label = "NUM";
+            label = "numbers";
             bindings = <
 &trans     &trans     &trans    &trans    &trans  &kp LS(PRCNT)  &kp N7  &kp N8  &kp N9  &kp LS(PLUS)
 &kp LSHFT  &kp LCTRL  &kp LALT  &kp LGUI  &trans  &kp EQUAL      &kp N4  &kp N5  &kp N6  &kp MINUS
@@ -115,7 +115,7 @@
         };
 
         FKEY {
-            label = "FKEY";
+            label = "fkeys";
             bindings = <
 &kp F1   &kp F2   &kp F3   &kp F4   &none       &none  &bootloader &sys_reset      &out OUT_TOG &none 
 &kp F5   &kp F6   &kp F7   &kp F8   &none       &none  &kp RGUI    &kp RALT        &kp RCTRL    &kp RSHFT
@@ -127,19 +127,19 @@
         };
 
         GAME1 {
-            label = "GAME1";
+            label = "game_1";
             bindings = <
-&kp TAB    &kp Q  &kp W  &kp E      &kp R     &kp T      &kp Y     &kp U  &kp I      &kp O
-&kp LSHFT  &kp A  &kp S  &kp D      &kp F     &kp G      &kp H     &kp J  &kp K      &kp L
-&kp LCTRL  &kp Z  &kp X  &kp C      &kp V     &kp B      &kp N     &kp M  &kp COMMA  &kp DOT
-                         &kp SPACE  &slm 6 6  &kp ENTER  &kp BSPC
+&kp TAB    &kp Q  &kp W  &kp E      &kp R           &kp T      &kp Y     &kp U  &kp I      &kp O
+&kp LSHFT  &kp A  &kp S  &kp D      &kp F           &kp G      &kp H     &kp J  &kp K      &kp L
+&kp LCTRL  &kp Z  &kp X  &kp C      &kp V           &kp B      &kp N     &kp M  &kp COMMA  &kp DOT
+                         &kp SPACE  &slm G2 G2      &kp ENTER  &kp BSPC
             >;
 
             sensor-bindings = <&inc_dec_kp C_VOL_UP C_VOL_DN>;
         };
 
         GAME2 {
-            label = "GAME2";
+            label = "game_2";
             bindings = <
 &kp M   &kp I   &kp T   &kp G    &kp B   &kp P  &none  &none  &none  &to 0
 &kp N1  &kp N2  &kp N3  &kp N4   &kp N5  &none  &none  &none  &none  &none
